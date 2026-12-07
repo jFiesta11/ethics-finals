@@ -1,0 +1,18 @@
+.canvas {
+  position: relative;
+  min-height: 100svh;
+  overflow: hidden;
+  background: #d9d9d9;
+}
+
+.layout-panel {
+  position: absolute;
+  inset: 14.4% 4.6% 0 23.5%;
+  background: #fff;
+}
+
+@media (max-width: 600px) {
+  .layout-panel {
+    inset: 12% 5% 0 12%;
+  }
+}
