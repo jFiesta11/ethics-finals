@@ -35,11 +35,9 @@ export const scenarios = [
     prompt:
       "You have thirty minutes left and one paragraph still feels thin. What do you do?",
     perspectives: {
-      you: "Notice the pressure without letting it pick for you.",
-      classmate:
-        "A classmate may be relying on the same deadline and a fair comparison.",
-      whole:
-        "The whole picture includes both the grade today and the skill you are building.",
+      you: "The deadline is real, so it makes sense that a shortcut feels tempting. Give yourself a focused few minutes to work out what is missing, and use any tool to help you think—not to pass off someone else’s words as your own.",
+      classmate: "Your classmates are working under the same deadline and will be judged alongside your submission. Turning in generated writing as your own can make that comparison unfair, even when stress—not bad intentions—is what led you there.",
+      whole: "Your grade matters, but so does the skill you will need for the next assignment. Use support to get unstuck, then write and check the paragraph yourself so the final work still reflects what you understand.",
     },
     options: [
       {
@@ -63,10 +61,9 @@ export const scenarios = [
     prompt:
       "A friend offers their completed problem set “just for a reference.”",
     perspectives: {
-      you: "You can protect the friendship while protecting your own work.",
-      classmate:
-        "Their effort deserves credit instead of becoming invisible source material.",
-      whole: "A generous boundary can be more useful than a quick yes.",
+      you: "It can feel awkward to turn down help from a friend who means well. Thank them, ask them to explain the step you are stuck on, then put their paper away and work through your own solution.",
+      classmate: "Your friend spent time solving those problems, and the answers should remain their work. Copying them—even if you change a few words—could put both your friend’s effort and your academic trust at risk.",
+      whole: "You can protect the friendship and still do your own learning. Talk through the idea, compare reasoning if your class allows it, or ask your instructor for help; make sure the submitted solution is genuinely yours.",
     },
     options: [
       {
@@ -89,10 +86,9 @@ export const scenarios = [
   {
     prompt: "You spot a mistake in a source that everyone else is citing.",
     perspectives: {
-      you: "Speaking up can feel bigger than the mistake itself.",
-      classmate:
-        "Others may build their work on the claim if nobody checks it.",
-      whole: "Careful disagreement keeps shared knowledge usable.",
+      you: "You might worry that correcting a popular source will make you look difficult or draw attention to your work. Verify the claim with a reliable source first, then raise the concern calmly and explain what you found.",
+      classmate: "Your classmates may use the same claim in papers or presentations. A respectful correction gives them a chance to check it before repeating the mistake or building more work on top of it.",
+      whole: "Shared knowledge stays useful when people can question and correct it. Show your evidence, be clear about what you are still unsure of, and focus the conversation on the claim rather than on blaming anyone.",
     },
     options: [
       {
@@ -115,9 +111,9 @@ export const scenarios = [
   {
     prompt: "Your group project is drifting because no one owns the next step.",
     perspectives: {
-      you: "A small act of coordination can turn frustration into momentum.",
-      classmate: "The quietest person may be waiting for a clear invitation.",
-      whole: "Shared work needs clarity, not one person carrying everything.",
+      you: "It is frustrating when the project is stuck and the deadline is getting closer. Instead of taking every task on yourself, name one concrete next step, ask who can take it, and agree on a time to check in.",
+      classmate: "A quiet teammate might be confused, busy, or unsure how to help—not unwilling to contribute. A clear invitation and a specific task make it easier for everyone to take part fairly.",
+      whole: "The grade matters, but so does making the workload visible and shared. Agree on responsibilities and a timeline, then speak up early if plans change so one person is not left carrying the entire project.",
     },
     options: [
       {
@@ -141,11 +137,9 @@ export const scenarios = [
     prompt:
       "An AI chat gives you an answer that sounds confident but has no source.",
     perspectives: {
-      you: "Confidence in a sentence is not the same as evidence.",
-      classmate:
-        "Anyone reading your work may trust the claim because you presented it.",
-      whole:
-        "Checking the answer is part of being accountable for what you publish.",
+      you: "A confident answer can feel reassuring when you are tired or short on time, but confidence is not proof. Look for a trustworthy source and make sure you can explain why the claim is reliable before using it.",
+      classmate: "Readers may assume that a claim in your assignment has been checked. If it is false or invented, they could carry that mistake into their own work, so do not pass it along until you can support it.",
+      whole: "AI can help you get started, but you are still responsible for what you submit. Verify important claims with reliable sources, remove or correct anything unsupported, and follow your course’s rules for disclosing AI use.",
     },
     options: [
       {
@@ -168,9 +162,9 @@ export const scenarios = [
   {
     prompt: "You receive feedback that your argument is unclear.",
     perspectives: {
-      you: "Feedback can be information, not a verdict about your ability.",
-      classmate: "The reader is giving you a map of where they got lost.",
-      whole: "Revision is how an idea becomes more generous to its audience.",
+      you: "It can sting to hear that a draft is confusing, especially after working hard on it. That feedback is about this version, not your ability; ask which part lost the reader and revise that section while keeping your main idea.",
+      classmate: "The reader is telling you where they could no longer follow the argument, not necessarily rejecting what you have to say. Their question can show you what needs more explanation for the next person who reads it.",
+      whole: "Revision helps your ideas reach people beyond you. Clarify the claim, add evidence where it is missing, and keep the changes connected to your purpose instead of rewriting everything out of anxiety.",
     },
     options: [
       {
@@ -193,11 +187,9 @@ export const scenarios = [
   {
     prompt: "You realize you submitted a sentence without a citation.",
     perspectives: {
-      you: "Repairing a small mistake is more honest than hiding it.",
-      classmate:
-        "Clear credit helps other people trace and learn from the work.",
-      whole:
-        "Accountability is a practice that gets easier when started early.",
+      you: "It is uncomfortable to notice the missing citation after submitting, but the mistake may be fixable. Check the source details, make the correction, and contact your instructor promptly so they understand what happened.",
+      classmate: "Without a citation, readers cannot tell where the idea came from or check the source themselves. Giving clear credit respects the original author and helps other students follow the evidence.",
+      whole: "A small problem handled early is usually better than hiding it or treating the whole assignment as ruined. Be honest about what happened, correct the citation, and follow your school’s process for updating submitted work.",
     },
     options: [
       {
